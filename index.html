@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyNotes 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MyNotes 2026</h1>
+    </header>
+    
+    <main>
+        <section class="form-section">
+            <h2>Adicionar Nova Nota</h2>
+            <form id="form-nota"method="POST">
+                <label for="titulo">Título:</label>
+                <input type="text" id="titulo" name="primeiro" required placeholder="Digite o título da nota">
+
+                <label for="conteudo">Conteúdo:</label>
+                <textarea id="conteudo" name="conteudo" rows="4" required placeholder="Escreva sua nota aqui..."></textarea>
+
+                <button type="submit", id="salvar">Salvar Nota</button>
+            </form>
+        </section>
+
+        <section class="notas-section">
+            <h2>Minhas Notas</h2>
+            <div id="container-notas" class="container-notas">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
